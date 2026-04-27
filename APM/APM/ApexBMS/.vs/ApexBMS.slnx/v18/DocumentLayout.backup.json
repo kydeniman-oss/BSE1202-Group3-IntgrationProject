@@ -1,0 +1,861 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\exportreportform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\exportreportform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\exportreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\exportreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\exportreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\exportreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\barbersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\barbersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\loginsignupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\loginsignupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\managerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\managerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\managerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\managerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\managerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\managerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\barbersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\barbersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\barbersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\barbersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\walkinregistrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\walkinregistrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\walkinregistrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\walkinregistrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\data\\datastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:data\\datastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\loginsignupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\loginsignupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\walkinconsentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\walkinconsentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\walkinconsentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\walkinconsentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\servicesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\servicesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\servicesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\servicesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\loginsignupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\loginsignupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\ownerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\ownerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\managerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\managerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\ownerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\ownerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\helpers\\navhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:helpers\\navhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\homeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\homeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\walkinconsentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\walkinconsentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\slotsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\slotsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\helpers\\appfonts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:helpers\\appfonts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\ownerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\ownerloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\consentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\consentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\consentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\consentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\ownerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\ownerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\ownerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\ownerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\managerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\managerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\managerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\managerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\helpers\\appcolors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:helpers\\appcolors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\ownerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\ownerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\homeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\homeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\slotsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\slotsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\bookingconfirmationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\bookingconfirmationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\forms\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5467BEB-54D2-4EB8-9E14-C375F18C38AB}|ApexBMS.csproj|solutionrelative:forms\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\walkinregistrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\walkinregistrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\exportreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\exportreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\servicesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\servicesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\bookingconfirmationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\bookingconfirmationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\bookingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\forms\\consentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:forms\\consentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\models\\walkinrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:models\\walkinrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|c:\\users\\iman\\desktop\\apm\\apm\\apexbms\\models\\barber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1148C9DE-76B0-5FAA-6B24-A69E02853A0E}|ApexBMS.csproj|solutionrelative:models\\barber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OwnerLoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\OwnerLoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\OwnerLoginForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\OwnerLoginForm.cs",
+              "RelativeToolTip": "Forms\\OwnerLoginForm.cs",
+              "ViewState": "AgIAAFYAAAAAeJ7XIFTgv4QAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:36:30.058Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DataStore.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Data\\DataStore.cs",
+              "RelativeDocumentMoniker": "Data\\DataStore.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Data\\DataStore.cs",
+              "RelativeToolTip": "Data\\DataStore.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAswCEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:22:39.843Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExportReportForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ExportReportForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\ExportReportForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ExportReportForm.Designer.cs",
+              "RelativeToolTip": "Forms\\ExportReportForm.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:52:44.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExportReportForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ExportReportForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ExportReportForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ExportReportForm.cs [Design]",
+              "RelativeToolTip": "Forms\\ExportReportForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:51:25.933Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BarbersForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\BarbersForm.cs",
+              "RelativeDocumentMoniker": "Forms\\BarbersForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\BarbersForm.cs [Design]",
+              "RelativeToolTip": "Forms\\BarbersForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:31:02.085Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ServicesForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ServicesForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ServicesForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ServicesForm.cs [Design]",
+              "RelativeToolTip": "Forms\\ServicesForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:30:35.322Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginSignupForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\LoginSignupForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginSignupForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\LoginSignupForm.cs [Design]",
+              "RelativeToolTip": "Forms\\LoginSignupForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:30:27.216Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ConsentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ConsentForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ConsentForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ConsentForm.cs [Design]",
+              "RelativeToolTip": "Forms\\ConsentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T07:55:34.984Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OwnerLoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\OwnerLoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\OwnerLoginForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\OwnerLoginForm.cs [Design]",
+              "RelativeToolTip": "Forms\\OwnerLoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T07:55:29.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OwnerDashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\OwnerDashboardForm.cs",
+              "RelativeDocumentMoniker": "Forms\\OwnerDashboardForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\OwnerDashboardForm.cs [Design]",
+              "RelativeToolTip": "Forms\\OwnerDashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T07:43:38.638Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WalkInRegistrationForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\WalkInRegistrationForm.cs",
+              "RelativeDocumentMoniker": "Forms\\WalkInRegistrationForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\WalkInRegistrationForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\WalkInRegistrationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:39:52.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WalkInConsentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\WalkInConsentForm.cs",
+              "RelativeDocumentMoniker": "Forms\\WalkInConsentForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\WalkInConsentForm.cs [Design]",
+              "RelativeToolTip": "Forms\\WalkInConsentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T07:43:36.845Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ManagerDashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ManagerDashboardForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ManagerDashboardForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ManagerDashboardForm.cs [Design]",
+              "RelativeToolTip": "Forms\\ManagerDashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T07:43:31.293Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WalkInRegistrationForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\WalkInRegistrationForm.cs",
+              "RelativeDocumentMoniker": "Forms\\WalkInRegistrationForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\WalkInRegistrationForm.cs [Design]",
+              "RelativeToolTip": "Forms\\WalkInRegistrationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T19:59:47.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OwnerDashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\OwnerDashboardForm.cs",
+              "RelativeDocumentMoniker": "Forms\\OwnerDashboardForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\OwnerDashboardForm.cs",
+              "RelativeToolTip": "Forms\\OwnerDashboardForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:37:17.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ManagerLoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ManagerLoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ManagerLoginForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ManagerLoginForm.cs",
+              "RelativeToolTip": "Forms\\ManagerLoginForm.cs",
+              "ViewState": "AgIAAFkAAABAtu1/HIwywFwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:13:52.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HomeForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\HomeForm.cs",
+              "RelativeDocumentMoniker": "Forms\\HomeForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\HomeForm.cs",
+              "RelativeToolTip": "Forms\\HomeForm.cs",
+              "ViewState": "AgIAAL0BAAAAAAAAAAAAALsBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:24:46.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManagerLoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ManagerLoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ManagerLoginForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ManagerLoginForm.cs [Design]",
+              "RelativeToolTip": "Forms\\ManagerLoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T17:41:10.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ManagerDashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ManagerDashboardForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ManagerDashboardForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ManagerDashboardForm.cs",
+              "RelativeToolTip": "Forms\\ManagerDashboardForm.cs",
+              "ViewState": "AgIAADEBAAAAAAAAAAAkwDgBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:35:23.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "WalkInRegistrationForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\WalkInRegistrationForm.cs",
+              "RelativeDocumentMoniker": "Forms\\WalkInRegistrationForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\WalkInRegistrationForm.cs",
+              "RelativeToolTip": "Forms\\WalkInRegistrationForm.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAIwLgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:39:59.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "HomeForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\HomeForm.cs",
+              "RelativeDocumentMoniker": "Forms\\HomeForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\HomeForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\HomeForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:24:37.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "WalkInConsentForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\WalkInConsentForm.cs",
+              "RelativeDocumentMoniker": "Forms\\WalkInConsentForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\WalkInConsentForm.cs",
+              "RelativeToolTip": "Forms\\WalkInConsentForm.cs",
+              "ViewState": "AgIAAHAAAABAJclEkY0rwIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:38:54.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ExportReportForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ExportReportForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ExportReportForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ExportReportForm.cs",
+              "RelativeToolTip": "Forms\\ExportReportForm.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAcwM8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:38:12.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "NavHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Helpers\\NavHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\NavHelper.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Helpers\\NavHelper.cs",
+              "RelativeToolTip": "Helpers\\NavHelper.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:34:24.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SlotsForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\SlotsForm.cs",
+              "RelativeDocumentMoniker": "Forms\\SlotsForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\SlotsForm.cs",
+              "RelativeToolTip": "Forms\\SlotsForm.cs",
+              "ViewState": "AgIAAN8AAACghYFcPFgxwOMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:31:39.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ServicesForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ServicesForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ServicesForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ServicesForm.cs",
+              "RelativeToolTip": "Forms\\ServicesForm.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAcwLAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:30:45.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BarbersForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\BarbersForm.cs",
+              "RelativeDocumentMoniker": "Forms\\BarbersForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\BarbersForm.cs",
+              "RelativeToolTip": "Forms\\BarbersForm.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAuwAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:29:41.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BookingConfirmationForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\BookingConfirmationForm.cs",
+              "RelativeDocumentMoniker": "Forms\\BookingConfirmationForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\BookingConfirmationForm.cs",
+              "RelativeToolTip": "Forms\\BookingConfirmationForm.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAcwL4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:28:57.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BookingForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\BookingForm.cs",
+              "RelativeDocumentMoniker": "Forms\\BookingForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\BookingForm.cs",
+              "RelativeToolTip": "Forms\\BookingForm.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAcwBEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:28:02.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ConsentForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ConsentForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ConsentForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ConsentForm.cs",
+              "RelativeToolTip": "Forms\\ConsentForm.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAswK4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:27:26.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginSignupForm.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\LoginSignupForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginSignupForm.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\LoginSignupForm.cs",
+              "RelativeToolTip": "Forms\\LoginSignupForm.cs",
+              "ViewState": "AgIAAHkAAAAAbttM91gpwCsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:26:27.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:23:15.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "WalkInRecord.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Models\\WalkInRecord.cs",
+              "RelativeDocumentMoniker": "Models\\WalkInRecord.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Models\\WalkInRecord.cs",
+              "RelativeToolTip": "Models\\WalkInRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:21:39.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Models\\Booking.cs",
+              "RelativeToolTip": "Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:20:46.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:20:16.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Models\\Service.cs",
+              "RelativeDocumentMoniker": "Models\\Service.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Models\\Service.cs",
+              "RelativeToolTip": "Models\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:19:44.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Barber.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Models\\Barber.cs",
+              "RelativeDocumentMoniker": "Models\\Barber.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Models\\Barber.cs",
+              "RelativeToolTip": "Models\\Barber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:19:05.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AppFonts.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Helpers\\AppFonts.cs",
+              "RelativeDocumentMoniker": "Helpers\\AppFonts.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Helpers\\AppFonts.cs",
+              "RelativeToolTip": "Helpers\\AppFonts.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:18:10.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AppColors.cs",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Helpers\\AppColors.cs",
+              "RelativeDocumentMoniker": "Helpers\\AppColors.cs",
+              "ToolTip": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Helpers\\AppColors.cs",
+              "RelativeToolTip": "Helpers\\AppColors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:17:26.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WalkInConsentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\WalkInConsentForm.cs",
+              "RelativeDocumentMoniker": "Forms\\WalkInConsentForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\WalkInConsentForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\WalkInConsentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:38:47.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExportReportForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ExportReportForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ExportReportForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\ExportReportForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\ExportReportForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:38:05.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OwnerDashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\OwnerDashboardForm.cs",
+              "RelativeDocumentMoniker": "Forms\\OwnerDashboardForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\OwnerDashboardForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\OwnerDashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:37:10.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OwnerLoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\OwnerLoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\OwnerLoginForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\OwnerLoginForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\OwnerLoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:36:20.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ManagerDashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ManagerDashboardForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ManagerDashboardForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\ManagerDashboardForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\ManagerDashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:35:16.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SlotsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\SlotsForm.cs",
+              "RelativeDocumentMoniker": "Forms\\SlotsForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\SlotsForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\SlotsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:31:32.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ServicesForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ServicesForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ServicesForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\ServicesForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\ServicesForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:30:32.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BarbersForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\BarbersForm.cs",
+              "RelativeDocumentMoniker": "Forms\\BarbersForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\BarbersForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\BarbersForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:29:36.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ManagerLoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ManagerLoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ManagerLoginForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\ManagerLoginForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\ManagerLoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:43:04.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "BookingConfirmationForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\BookingConfirmationForm.cs",
+              "RelativeDocumentMoniker": "Forms\\BookingConfirmationForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\BookingConfirmationForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\BookingConfirmationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:28:52.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "BookingForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\BookingForm.cs",
+              "RelativeDocumentMoniker": "Forms\\BookingForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\BookingForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\BookingForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:27:59.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ConsentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\ConsentForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ConsentForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\ConsentForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\ConsentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:27:16.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginSignupForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Iman\\Desktop\\APM\\APM\\ApexBMS\\Forms\\LoginSignupForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginSignupForm.cs",
+              "ToolTip": "C:\\Users\\badus\\source\\repos\\ApexBMS\\Forms\\LoginSignupForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\badus\\source\\repos\\ApexBMS\\Forms\\LoginSignupForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:26:19.575Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
